@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARGELATO - Authentic Italian Gelato in Bled</title>
+    <link rel="stylesheet" href="assets/styles/styles.css">
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Video/Slideshow -->
+    <div class="background-media">
+        <video autoplay muted loop playsinline class="background-video">
+            <source src="assets/videos/gelato-background.mp4" type="video/mp4">
+        </video>
+        <div class="background-overlay"></div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="assets/audio/monte-carlo-jazz.mp3" type="audio/mpeg">
+        <source src="assets/audio/monte-carlo-jazz.ogg" type="audio/ogg">
+        <source src="assets/audio/monte-carlo-jazz.wav" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Play Button (visible) -->
+    <button class="music-play-button" id="musicPlayButton" onclick="toggleMusic()">
+        <i class="fas fa-play"></i>
+        <span>Play Music</span>
+    </button>
+
+    <!-- Dark Mode Toggle -->
+    <button class="dark-mode-toggle" id="darkModeToggle">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Header with logo/name -->
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <h1 class="logo-text">MARGELATO</h1>
+            </div>
+            <p class="tagline">Authentic Italian Artisanal Gelato</p>
+        </div>
+    </header>
+
+    <!-- Hero section with featured images -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Welcome to <strong>Margelato</strong></h2>
+                <p>Experience the <strong>finest Italian gelato</strong> by <strong>Lake Bled</strong></p>
+                <div class="hero-images">
+                    <!-- Featured gelato images from Instagram -->
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/authentic_gelato.png" alt="Authentic Italian gelato by Lake Bled">
+                        <div class="image-caption">Authentic Italian gelato by Lake Bled</div>
+                    </div>
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/menu_flavor_1.png" alt="Beautiful gelato display with colorful flavors">
+                        <div class="image-caption">Wide selection of artisanal flavors</div>
+                    </div>
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/menu_flavor_2.png" alt="Customers enjoying gelato outdoors">
+                        <div class="image-caption">Perfect lakeside gelato experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Margelato</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>Margelato</strong> brings the <strong>authentic taste of Italy</strong> to the beautiful shores of <strong>Lake Bled</strong>. Our <strong>artisanal gelato</strong> is made <strong>fresh daily</strong> using <strong>traditional Italian methods</strong> and the <strong>finest ingredients</strong> imported directly from Italy.</p>
+                    <p><strong>From Italy to your cone</strong> - experience the <strong>creamy texture</strong> and <strong>rich flavors</strong> that have made <strong>Italian gelato</strong> world-famous. Whether you're strolling along the lake promenade or enjoying a coffee break, <strong>Margelato</strong> offers the <strong>perfect sweet treat</strong>.</p>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-text">4.4/5 (25 reviews)</span>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/about_shop.png" alt="Our charming gelato shop overlooking Lake Bled">
+                        <div class="image-caption">Our charming gelato shop overlooking Lake Bled</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu highlights -->
+    <section class="menu">
+        <div class="container">
+            <h2>Our Gelato</h2>
+            <p class="menu-description">Discover our wide selection of authentic Italian gelato flavors, made fresh daily with traditional recipes.</p>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/wide_variety.png" alt="Wide variety of authentic Italian flavors">
+                        <div class="image-caption">Wide variety of authentic Italian flavors</div>
+                    </div>
+                    <h3>Wide Variety</h3>
+                    <p>From <strong>classic vanilla and chocolate</strong> to <strong>unique flavors</strong> like white chocolate, pistachio, and seasonal specials</p>
+                </div>
+                <div class="menu-item">
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/generous_portions.png" alt="Generous portions in cones or cups">
+                        <div class="image-caption">Generous portions in cones or cups</div>
+                    </div>
+                    <h3>Generous Portions</h3>
+                    <p><strong>Large, creamy scoops</strong> made <strong>fresh daily</strong> using <strong>traditional Italian methods</strong></p>
+                </div>
+                <div class="menu-item">
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/coffee_to_go.png" alt="Coffee to complement your gelato">
+                        <div class="image-caption">Coffee to complement your gelato experience</div>
+                    </div>
+                    <h3>Coffee to Go</h3>
+                    <p><strong>Perfect complement</strong> to your <strong>gelato experience</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location section -->
+    <section class="location">
+        <div class="container">
+            <h2>Find Us</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Location</h3>
+                    <p><strong>Address:</strong> Cesta svobode 19, 4260 Bled, Slovenia</p>
+                    <p><strong>By Lake Bled:</strong> Located off the main walkway in front of the lake, just a short walk from the castle and rowing center.</p>
+                    <p>Enjoy your gelato with stunning views of Lake Bled and the Julian Alps in the background.</p>
+                    <div class="hours">
+                        <h4>Hours</h4>
+                        <div class="hours-list">
+                            <p><strong>Saturday:</strong> 12–11 pm</p>
+                            <p><strong>Sunday:</strong> 12–11 pm</p>
+                            <p><strong>Monday:</strong> 12–11 pm</p>
+                            <p><strong>Tuesday:</strong> 12–11 pm</p>
+                            <p><strong>Wednesday:</strong> 12–11 pm</p>
+                            <p><strong>Thursday:</strong> 12–11 pm</p>
+                            <p><strong>Friday:</strong> 12–11 pm</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2756.872!2d14.096!3d46.366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477a97000d099b0d%3A0xd7b17ba20a76bc5b!2sMargelato!5e0!3m2!1sen!2ssi!4v1699999999999!5m2!1sen!2ssi"
+                        width="100%"
+                        height="300"
+                        style="border:0; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews section -->
+    <section class="reviews">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-item">
+                    <div class="review-avatar">
+                        <div class="avatar-circle">JM</div>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Great ice cream shop, off the main walkway in front of the lake, well worth the extra minute to go there. Wide selection of ice cream flavors, all four of us enjoyed them immensely."</p>
+                        <cite>- Julia Mason</cite>
+                    </div>
+                </div>
+                <div class="review-item">
+                    <div class="review-avatar">
+                        <div class="avatar-circle">CD</div>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Amazing experience. Big portions and good service. We came back here every night we were in Bled."</p>
+                        <cite>- Cayla Davis</cite>
+                    </div>
+                </div>
+                <div class="review-item">
+                    <div class="review-avatar">
+                        <div class="avatar-circle">ZS</div>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Margelato ice cream in Bled is fantastic! The variety of flavours is amazing, and my absolute favourite - white chocolate - beats any other ice cream for me."</p>
+                        <cite>- Zala Sepic</cite>
+                    </div>
+                </div>
+                <div class="review-item">
+                    <div class="review-avatar">
+                        <div class="avatar-circle">LB</div>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Absolutely delicious selection of artisanal ice creams - best ice cream in Bled! Great portion size too."</p>
+                        <cite>- Lewis Brooke</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story section -->
+    <section class="story">
+        <div class="container">
+            <h2>Our Story</h2>
+            <div class="story-content">
+                <div class="story-text">
+                    <p><strong>Margelato</strong> was born from a <strong>passion</strong> for <strong>authentic Italian gelato</strong> and the desire to share this culinary tradition with visitors to Slovenia's most beautiful lake.</p>
+                    <p>What started as a <strong>dream</strong> has become <strong>Bled's premier destination</strong> for <strong>artisanal gelato</strong>. Our <strong>commitment</strong> to <strong>quality</strong>, <strong>tradition</strong>, and <strong>exceptional service</strong> has made us a favorite among locals and tourists alike.</p>
+                    <p><strong>Every scoop</strong> tells a story - the story of <strong>Italian craftsmanship</strong>, <strong>local hospitality</strong>, and the <strong>simple joy</strong> of great gelato by a stunning lake.</p>
+                </div>
+                <div class="story-image">
+                    <div class="image-container">
+                        <img src="assets/images/processed-images/story_image_1.png" alt="Margelato's story by Lake Bled">
+                        <div class="image-caption">Crafting authentic Italian gelato since day one</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Setup Instructions (shows if images missing) -->
+    <section class="image-setup" id="imageSetup" style="display: none; background: #ffebee; padding: 2rem 0; border-top: 3px solid #f44336;">
+        <div class="container">
+            <h2 style="color: #d32f2f; text-align: center;">📸 Images Need Setup</h2>
+            <p style="text-align: center; color: #666; max-width: 600px; margin: 0 auto;">
+                Your images aren't loading. Run this command in Terminal to copy them:<br>
+                <code style="background: #f5f5f5; padding: 0.5rem; border-radius: 4px; display: block; margin: 1rem 0;">
+                cd /Users/isakzvegelj/Margelato/website && python3 copy_images.py
+                </code>
+                Or manually copy images from your <code>otherimages</code> and <code>flavors</code> folders.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Margelato. Authentic Italian Gelato in Bled.</p>
+            <p>Follow us on Instagram: <a href="https://www.instagram.com/_margelato_/" target="_blank">@_margelato_</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Dark Mode and Music -->
+    <script>
+        // Global variables
+        let musicPlaying = false;
+        const backgroundMusic = document.getElementById('backgroundMusic');
+
+        // Auto-play music function
+        function startMusic() {
+            if (!backgroundMusic) {
+                console.log('Audio element not found');
+                return;
+            }
+
+            if (!musicPlaying) {
+                backgroundMusic.volume = 0.7;
+
+                backgroundMusic.play().then(() => {
+                    musicPlaying = true;
+                    console.log('Monte Carlo jazz playing automatically 🎵');
+                }).catch(e => {
+                    console.log('Auto-play blocked by browser:', e);
+                    // Try again on first user interaction
+                    let userInteracted = false;
+                    function tryPlayOnInteraction() {
+                        if (!userInteracted) {
+                            userInteracted = true;
+                            backgroundMusic.play().then(() => {
+                                musicPlaying = true;
+                                console.log('Music started after user interaction 🎵');
+                            }).catch(e2 => console.log('Still failed after interaction:', e2));
+                        }
+                    }
+
+                    document.addEventListener('click', tryPlayOnInteraction, { once: true });
+                    document.addEventListener('keydown', tryPlayOnInteraction, { once: true });
+                    document.addEventListener('scroll', tryPlayOnInteraction, { once: true });
+                });
+            }
+        }
+
+        // Dark Mode Toggle
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        if (darkModeToggle) {
+            const moonIcon = darkModeToggle.querySelector('.fa-moon');
+            const sunIcon = darkModeToggle.querySelector('.fa-sun');
+
+            // Check for saved dark mode preference
+            if (localStorage.getItem('darkMode') === 'enabled') {
+                body.classList.add('dark-mode');
+                if (moonIcon) moonIcon.style.display = 'none';
+                if (sunIcon) sunIcon.style.display = 'block';
+            } else {
+                if (moonIcon) moonIcon.style.display = 'block';
+                if (sunIcon) sunIcon.style.display = 'none';
+            }
+
+            darkModeToggle.addEventListener('click', () => {
+                body.classList.toggle('dark-mode');
+
+                if (body.classList.contains('dark-mode')) {
+                    localStorage.setItem('darkMode', 'enabled');
+                    if (moonIcon) moonIcon.style.display = 'none';
+                    if (sunIcon) sunIcon.style.display = 'block';
+                } else {
+                    localStorage.setItem('darkMode', 'disabled');
+                    if (moonIcon) moonIcon.style.display = 'block';
+                    if (sunIcon) sunIcon.style.display = 'none';
+                }
+            });
+        }
+
+
+        // Check if images are loading
+        function checkImagesLoaded() {
+            const imageSetup = document.getElementById('imageSetup');
+            const images = document.querySelectorAll('img[src*="hero_image"], img[src*="about_image"], img[src*="menu_flavor"], img[src*="story_image"]');
+            let missingImages = 0;
+
+            images.forEach(img => {
+                if (img.complete && img.naturalHeight === 0) {
+                    missingImages++;
+                }
+            });
+
+            if (missingImages > 0) {
+                console.log(`${missingImages} images failed to load`);
+                if (imageSetup) {
+                    imageSetup.style.display = 'block';
+                }
+            } else {
+                console.log('All images loaded successfully');
+            }
+        }
+
+        // Attention-grabbing hero animation and auto-start music
+        window.addEventListener('load', () => {
+            // Start music automatically
+            setTimeout(startMusic, 500);
+
+            // Check images after page load
+            setTimeout(checkImagesLoaded, 1000);
+
+            const heroSection = document.querySelector('.hero');
+            const heroImages = document.querySelectorAll('.hero-images .image-container');
+
+            // Add entrance animations
+            setTimeout(() => {
+                if (heroSection) {
+                    heroSection.style.opacity = '1';
+                    heroSection.style.transform = 'translateY(0)';
+                }
+            }, 300);
+
+            // Stagger image animations
+            heroImages.forEach((image, index) => {
+                setTimeout(() => {
+                    image.style.opacity = '1';
+                    image.style.transform = 'translateY(0) scale(1)';
+                }, 600 + (index * 200));
+            });
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        console.log('Website loaded. Click the red "Play Music" button to start music.');
+    </script>
+</body>
+</html>
